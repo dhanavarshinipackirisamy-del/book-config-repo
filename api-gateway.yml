@@ -1,0 +1,5 @@
+jwt:
+  secret: mysecretkeymysecretkeymysecretkey
+spring:
+  config:
+    import: "optional:configserver:http://localhost:8888"
